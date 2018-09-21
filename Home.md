@@ -1,11 +1,20 @@
 Welcome to the ec463miniproject wiki!
 serial number: 00000000ea1ea2b2
 
-Install an operating system for the Pi on the micro SD card.
+****Personal Contribution:****
 
-raspberry pi set up 
-3. install an SSH client on your computer to communicate with the Pi's SSH server that you
-enabled.
+Hanchen Zhang:
+Install an operating system for the Pi on the micro SD card and raspberry pi set up 
+wifi resource connecting (our group special problem make this part a long time....)
+install an SSH client on computer to communicate with the Pi's SSH server
+enable camera and making sample video
+install required python library for code to work
+mechanical assembly
+coding of car detection
+writing report
 
-4. retrieve the Pi's unique serial number in /proc/cpuinfo and put as file .serial_number
-in the top of your miniproject GitHub repo. 
+Yangdi Li:
+enable camera and making sample video
+hotspot offering (final solution to the internet problem)
+coding of car detection
+writing report
